@@ -366,8 +366,8 @@ h2{font:500 clamp(40px,10vw,53px)/1.06 var(--serif);letter-spacing:-.032em;margi
 .function .maplink{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:8px;min-height:44px;font-size:14px;text-decoration:underline;text-underline-offset:4px}
 #events .small{margin:16px auto 0}
 .story{background:#143e37;color:var(--paper);padding-inline:0;position:relative;overflow:hidden}
-.story .label{color:var(--gold)}.story h2{margin-bottom:17px}.story .rule{color:#efc988}
-.story>p{font:500 21px/1.32 var(--serif);max-width:420px;margin:auto;padding:0 28px}
+.story>p{font:italic 500 clamp(23px,6vw,29px)/1.3 var(--serif);max-width:470px;margin:auto;padding:0 7%;text-wrap:balance}
+.story h2{color:var(--gold);font-size:clamp(22px,5.7vw,29px);margin:22px 4% 0;letter-spacing:normal;text-wrap:balance}
 .album{margin:26px 7% 10px}.album figure{position:relative}.mat{height:clamp(310px,56svh,536px);border:1px solid #d9b074;padding:6px;border-radius:160px 160px 0 0;overflow:hidden;position:relative}
 .mat img{height:100%;object-fit:cover;border-radius:inherit;object-position:50% 34%}
 .mat.wide{border-radius:8px;display:grid;place-items:center;background:#11322d}
@@ -434,7 +434,7 @@ footer button{font-size:13px;border-bottom:1px solid var(--gold);padding:10px}
 <a id="calendar" class="pill" download="Praveen-Shristy-Wedding.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FPraveen%20and%20Shristy%2F%2FWedding%2F%2FEN%0D%0ACALSCALE%3AGREGORIAN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3A20270222-wedding-ps-varanasi%40invitation.local%0D%0ADTSTAMP%3A20261228T072147Z%0D%0ADTSTART%3BVALUE%3DDATE%3A20270222%0D%0ADTEND%3BVALUE%3DDATE%3A20270223%0D%0ASUMMARY%3APraveen%20%26%20Shristy%20-%20Wedding%0D%0ALOCATION%3AOfficers%20Club%5C%2C%20BLW%5C%2C%20Varanasi%5C%2C%20Uttar%20Pradesh%5C%2C%20India%0D%0ADESCRIPTION%3AWedding%20and%20pheras.%20Ceremony%20time%20to%20be%20confirmed.%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-9 3v5m-2.5-2.5h5"/></svg>Add to calendar</a>
 <p class="small">Save the day now. Ceremony times will follow.</p></div>
 </header>
-<nav aria-label="Invitation"><a href="#events">Celebrations</a><a href="#story">Our story</a><a href="#venue">Venue</a></nav>
+<nav aria-label="Invitation"><a href="#events">Celebrations</a><a href="#story">Photos</a><a href="#venue">Venue</a></nav>
 <section class="chapter" id="events"><div class="label">21 – 22 February · Varanasi</div><h2>The celebrations</h2>
 <div class="tabs"><button class="tab" aria-pressed="true">Haldi</button><button class="tab" aria-pressed="false">Wedding</button></div>
 <div class="track" id="functions" tabindex="0" aria-label="Swipe between celebrations">
@@ -449,10 +449,9 @@ footer button{font-size:13px;border-bottom:1px solid var(--gold);padding:10px}
 <div class="rule"><i></i></div><p>Officers Club</p><small>BLW, Varanasi, Uttar Pradesh, India</small>
 <a class="maplink" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=Officers+Club%2C+BLW%2C+Banaras+Locomotive+Works%2C+Varanasi%2C+Uttar+Pradesh%2C+India"><svg class="icon" viewBox="0 0 24 24"><use href="#pin"/></svg>Wedding on Google Maps</a></article></div>
 <p class="small">Swipe or tap a celebration to see the details.</p></section>
-<section class="chapter story" id="story"><div class="label">From our first hello</div><h2>Our story</h2>
-<p>Our first hello crossed an ocean in June 2025. By November, we were walking through the hills of Kalimpong together. From Kolkata to the waterfalls of Shillong, our favourite part of every trip was the time we spent together.</p>
-<div class="rule"><i></i></div>
-<p>On 7 December 2026, we said yes in Howrah. Now we get to celebrate with you in Kashi.</p>
+<section class="chapter story" id="story">
+<p>From the banks of the Ganga to the heart of Bengal, across oceans and borders, two beautiful journeys unite to begin one forever.</p>
+<h2>Some of our photos together</h2>
 <div class="track album" id="album" aria-label="Our wedding photographs" tabindex="0"></div>
 <div class="controls"><button id="prev" class="arrow" aria-label="Previous photo"><svg class="icon" viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
 <span class="num" id="count" aria-live="polite"></span>
